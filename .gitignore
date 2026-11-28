@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+wwwroot/uploads/profile/*
+!wwwroot/uploads/profile/.gitkeep
+appsettings.Development.json
